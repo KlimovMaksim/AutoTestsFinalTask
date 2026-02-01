@@ -9,7 +9,7 @@ import org.testng.annotations.Test;
 import ru.klimov.utils.Config;
 import ru.klimov.utils.WebDriverManger;
 
-public class WikipediaTests {
+public class WikipediaWebTests {
 
     private WebDriver driver;
     private WikipediaPage wikipediaPage;
